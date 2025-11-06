@@ -1,0 +1,71 @@
+.wrapper {
+  --tw-bg-opacity: 1;
+  background-color: rgb(242 242 248 / var(--tw-bg-opacity));
+  display: flex;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px; /* Giới hạn chiều rộng */
+  padding: 0 20px;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 10px; 
+  border: 1px solid #ddd;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  width: 500px;
+
+  svg {
+    color: #555; 
+    font-size: 16px;
+  }
+
+  input {
+    border: none;
+    outline: none;
+    font-size: 14px;
+    color: #333;
+    width: 100%;
+
+    &::placeholder {
+      color: #999; /* Màu placeholder xám nhạt */
+    }
+  }
+}
+
+
+button {
+  background: linear-gradient(to bottom, #ffcc33, #ff9900);
+  border: 1px solid #cc7a00;
+  color: #000; 
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 20px;
+  border-radius: 10px; 
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: linear-gradient(to bottom, #ffdd55, #ffaa33);
+  }
+
+  &:active {
+    background: linear-gradient(to bottom, #ffaa33, #ff8800);
+    transform: scale(0.98);
+  }
+}
